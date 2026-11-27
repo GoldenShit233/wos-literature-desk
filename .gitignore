@@ -1,0 +1,30 @@
+# Private runtime data and literature exports
+任务数据/
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.xlsm
+*.pdf
+.env
+.env.*
+
+# Local environments and build products
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+*.exe
+*.zip
+*.log
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
